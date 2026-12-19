@@ -51,6 +51,7 @@
 
 ##  **Connect With Me** :
 
+
 <div align="left">
   <a href="https://www.linkedin.com/in/brencerego">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="65" height="50" alt="linkedin logo"></a>
@@ -60,5 +61,6 @@
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="65" height="50" alt="instagram logo"></a>
   <a href="https://www.youtube.com/@brencerego">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="65" height="50" alt="youtube logo"></a>
-</div>
-
+<a href="mailto:brencerego18@gmail.com">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_(2020).svg" width="65" height="50" alt="Gmail logo">
+</a>
